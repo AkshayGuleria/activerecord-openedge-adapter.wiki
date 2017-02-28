@@ -146,20 +146,21 @@ Examples:
 
 ## Type Casting  
 
-| _. Progress OpenEdge | _. Progress / SQL | _. Rails |
-| INTEGER | Integer | : Integer |
-| CHAR | Varchar | : String |
-| INT64 | Bigint | : Integer |
-| DATE | Date | : Date |
-| DECIMAL | Numeric (,) | : Decimal |
-| LOGICAL | Bit (1) | : Boolean |
-| DATETIME | Timestamp | : Datetime |
-| DATETIME-TZ | Timestamp with time zone | : Timestamp |
-| BLOB | Lvarbinary (104857600) | : Binary |
-| CLOB | Lvarchar (104857600) | : Text |
-| Raw | Varbinary | : Binary |
-| RECID (depreciated) | Integer (10) | : Integer |
-| ROWID | Bigint | : Integer |
+|Progress OpenEdge |Progress/SQL |Rails|
+|:------------------|:-------------|:-----|                                                                  
+| INTEGER | integer | :integer |
+| CHAR | varchar | :string | 
+| INT64 | bigint | :integer |
+| DATE | date | :date |
+| DECIMAL | numeric(,) | :decimal |
+| LOGICAL | bit(1) | :boolean |
+| DATETIME | timestamp | :datetime |
+| DATETIME-TZ | Timestamp with time zone | :timestamp |
+| BLOB | lvarbinary(104857600) | :binary |
+| CLOB | lvarchar(104857600) | :text |
+| RAW | varbinary | :binary |
+| RECID (depreciated) | integer(10) | :integer |
+| ROWID | bigint | :integer |
 
 * Note *: No type <code> float </code> in Progress.
 
