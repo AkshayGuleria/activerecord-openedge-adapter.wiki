@@ -1,4 +1,4 @@
-# ActiveRecord OpenEdge Adapter
+# ActiveRecord OpenEdge Adapter (translated via google translate and fixed somethings by hand)
 
 ##  JDBC OpenEdge connections jars to be included in project
 
