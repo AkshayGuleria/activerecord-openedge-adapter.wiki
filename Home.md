@@ -3,9 +3,9 @@
 ##  JDBC OpenEdge connections jars to be included in project
 
 You must have JDBC [OpenEdge] (http://web.progress.com/en/openedge/index.html) (Commercial License). They are to be placed in the "lib" directory of your rails project. The following .jar files are required:
-* Base.jar
-* Startedge.jar
-* Util.jar
+* base.jar
+* openedge.jar
+* util.jar
 
 
 ## Ids management
